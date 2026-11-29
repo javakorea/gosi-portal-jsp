@@ -1,0 +1,11 @@
+.fa { display: inline-block; font-style: normal; line-height: 1; }
+.fa-book::before { content: "▤"; }
+.fa-pencil::before { content: "✎"; }
+.fa-calendar::before { content: "▦"; }
+.fa-bar-chart::before { content: "▥"; }
+.fa-trophy::before { content: "★"; }
+.fa-certificate::before { content: "✪"; }
+.fa-file-text-o::before { content: "▧"; }
+.fa-desktop::before { content: "▣"; }
+.fa-graduation-cap::before { content: "◆"; }
+.fa-wpforms::before { content: "☷"; }
